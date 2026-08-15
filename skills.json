@@ -1,1 +1,1549 @@
-[]
+[
+  {
+    "name": "PDF processing",
+    "slug": "pdf-processing",
+    "description": "Fills forms, extracts text/tables, merges/splits, and creates new PDF files.",
+    "category": "documents",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Word document creation",
+    "slug": "word-document-creation",
+    "description": "Creates and edits .docx files with tracked changes, comments, headers/footers, and styles preserved.",
+    "category": "documents",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/docx/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "PowerPoint creation",
+    "slug": "powerpoint-creation",
+    "description": "Builds and edits .pptx slide decks, including layouts, speaker notes, and chart/table slides.",
+    "category": "documents",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pptx/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Excel spreadsheets",
+    "slug": "excel-spreadsheets",
+    "description": "Reads, formats, and writes .xlsx workbooks with formulas, multiple sheets, and charts.",
+    "category": "documents",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/xlsx/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Brand guidelines",
+    "slug": "brand-guidelines",
+    "description": "Applies a company's documented brand rules (color, type, logo use) consistently to any generated asset.",
+    "category": "design",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/brand-guidelines/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Canvas design",
+    "slug": "canvas-design",
+    "description": "Produces polished visual layouts (social graphics, one-pagers) on an HTML/CSS canvas.",
+    "category": "design",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Theme factory",
+    "slug": "theme-factory",
+    "description": "Generates cohesive color/type/spacing design systems from a short brand description.",
+    "category": "design",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Document co-authoring",
+    "slug": "doc-coauthoring",
+    "description": "Structures long-form collaborative writing sessions (drafts, revisions, comment threads) for shared documents.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/doc-coauthoring/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Internal communications",
+    "slug": "internal-comms",
+    "description": "Drafts internal announcements, updates, and memos in a consistent organizational voice.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/internal-comms/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Web artifact builder",
+    "slug": "web-artifacts-builder",
+    "description": "Assembles interactive single-file web pages/landing pages as shareable artifacts.",
+    "category": "design",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/web-artifacts-builder/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Skill creator",
+    "slug": "skill-creator",
+    "description": "Scaffolds a new SKILL.md package (frontmatter, structure, packaging) from a plain-language description of what the skill should do.",
+    "category": "productivity",
+    "agents": [
+      "claude-code",
+      "claude-ai"
+    ],
+    "owner": "anthropics",
+    "ownerUrl": "https://github.com/anthropics",
+    "repoUrl": "https://github.com/anthropics/skills",
+    "skillUrl": "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/SKILL.md",
+    "license": null,
+    "variants": []
+  },
+  {
+    "name": "Test-driven development",
+    "slug": "test-driven-development",
+    "description": "Enforces a strict red-green-refactor loop so code changes always start from a failing test.",
+    "category": "coding",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "obra",
+    "ownerUrl": "https://github.com/obra",
+    "repoUrl": "https://github.com/obra/superpowers",
+    "skillUrl": "https://raw.githubusercontent.com/obra/superpowers/main/skills/test-driven-development/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Systematic debugging",
+    "slug": "systematic-debugging",
+    "description": "Walks through a structured root-cause isolation process instead of guessing at fixes.",
+    "category": "coding",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "obra",
+    "ownerUrl": "https://github.com/obra",
+    "repoUrl": "https://github.com/obra/superpowers",
+    "skillUrl": "https://raw.githubusercontent.com/obra/superpowers/main/skills/systematic-debugging/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Copywriting",
+    "slug": "copywriting",
+    "description": "Writes conversion-focused marketing copy (headlines, landing pages, ads) using proven direct-response frameworks.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/copywriting/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Conversion rate optimization",
+    "slug": "conversion-rate-optimization",
+    "description": "Audits a funnel or page for friction and proposes prioritized CRO experiments.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/cro/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Customer research",
+    "slug": "customer-research",
+    "description": "Synthesizes customer interviews, reviews, and support tickets into themes and JTBD insights.",
+    "category": "research",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/customer-research/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "A/B testing design",
+    "slug": "ab-testing",
+    "description": "Designs statistically sound experiments and interprets test results for marketing/product changes.",
+    "category": "data",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/ab-testing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "SEO audit",
+    "slug": "seo-audit",
+    "description": "Runs a technical and content SEO audit of a site and produces prioritized fixes.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/seo-audit/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Cold email writing",
+    "slug": "cold-email",
+    "description": "Writes personalized cold outbound email sequences with subject lines and follow-ups.",
+    "category": "sales",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/cold-email/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Pricing strategy",
+    "slug": "pricing-strategy",
+    "description": "Builds pricing tiers and packaging recommendations from market and value-metric analysis.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/pricing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Competitor profiling",
+    "slug": "competitor-profiling",
+    "description": "Builds a structured competitor profile covering positioning, pricing, and messaging.",
+    "category": "research",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/competitor-profiling/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Marketing plan builder",
+    "slug": "marketing-plan",
+    "description": "Produces a channel-by-channel marketing plan with goals, budget, and timeline from a product brief.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/marketing-plan/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Influencer marketing",
+    "slug": "influencer-marketing",
+    "description": "Plans creator/influencer outreach campaigns, including shortlisting and brief templates.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/influencer-marketing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "PR and press outreach",
+    "slug": "public-relations",
+    "description": "Drafts press releases and journalist pitch lists for a product or company announcement.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/public-relations/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Product launch planning",
+    "slug": "product-launch",
+    "description": "Plans a multi-channel launch sequence (teaser, day-of, follow-up) for a new product or feature.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/launch/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Referral program design",
+    "slug": "referral-program",
+    "description": "Designs a referral/reward program structure and the copy needed to launch it.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/referrals/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Product marketing brief",
+    "slug": "product-marketing",
+    "description": "Builds positioning statements and sales-enablement one-pagers for a product launch.",
+    "category": "product",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/product-marketing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Marketing psychology",
+    "slug": "marketing-psychology",
+    "description": "Applies behavioral-psychology principles (scarcity, social proof, framing) to copy and offers.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/marketing-psychology/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Social media content",
+    "slug": "social-media-content",
+    "description": "Drafts platform-native social posts and content calendars from a single source idea.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/social/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Marketing attribution",
+    "slug": "marketing-attribution",
+    "description": "Models multi-touch attribution to show which channels actually drive conversions.",
+    "category": "data",
+    "agents": [
+      "claude-code",
+      "generic"
+    ],
+    "owner": "coreyhaines31",
+    "ownerUrl": "https://github.com/coreyhaines31",
+    "repoUrl": "https://github.com/coreyhaines31/marketingskills",
+    "skillUrl": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/skills/attribution/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Funnel analysis",
+    "slug": "funnel-analysis",
+    "description": "Maps and diagnoses a marketing/sales funnel to find the highest-leverage drop-off to fix.",
+    "category": "marketing",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-marketing-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-marketing-claude/main/skills/market-funnel/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Client proposal writer",
+    "slug": "client-proposal-writer",
+    "description": "Generates client-ready marketing proposals with scope, timeline, and pricing.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-marketing-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-marketing-claude/main/skills/market-proposal/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Landing page copywriting",
+    "slug": "landing-page-copy",
+    "description": "Writes and structures a full landing page (hero, benefits, proof, CTA) for a campaign.",
+    "category": "design",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-marketing-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-marketing-claude/main/skills/market-landing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Brand audit",
+    "slug": "brand-audit",
+    "description": "Audits a website/brand presence against competitors and flags positioning gaps.",
+    "category": "marketing",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-marketing-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-marketing-claude/main/skills/market-brand/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Ideal customer profile builder",
+    "slug": "ideal-customer-profile",
+    "description": "Builds an ICP definition and scoring model from existing customer/deal data.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-sales-team-claude/main/skills/sales-icp/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Objection handling playbook",
+    "slug": "objection-handling",
+    "description": "Generates rebuttals and talk tracks for common sales objections.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-sales-team-claude/main/skills/sales-objections/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Sales prospecting",
+    "slug": "sales-prospecting",
+    "description": "Researches and shortlists prospect accounts matching an ICP.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-sales-team-claude/main/skills/sales-prospect/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Lead qualification (BANT/MEDDIC)",
+    "slug": "lead-qualification",
+    "description": "Scores and qualifies inbound leads against BANT/MEDDIC criteria.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "zubair-trabzada",
+    "ownerUrl": "https://github.com/zubair-trabzada",
+    "repoUrl": "https://github.com/zubair-trabzada/ai-sales-team-claude",
+    "skillUrl": "https://raw.githubusercontent.com/zubair-trabzada/ai-sales-team-claude/main/skills/sales-qualify/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Keyword research",
+    "slug": "keyword-research",
+    "description": "Finds and clusters target keywords by search intent and difficulty.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/keyword-research/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "SEO content brief",
+    "slug": "seo-content-brief",
+    "description": "Produces a writer-ready content brief (outline, keywords, competitors) for an SEO article.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/seo-content-brief/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Backlink audit",
+    "slug": "backlink-audit",
+    "description": "Reviews a site's backlink profile for toxic links and link-building opportunities.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/backlink-audit/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Competitor analysis",
+    "slug": "competitor-analysis",
+    "description": "Compares a product against named competitors across features, pricing, and messaging.",
+    "category": "research",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/competitor-analysis/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Content calendar planner",
+    "slug": "content-calendar",
+    "description": "Builds a multi-week content calendar across channels from a set of campaign themes.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/content-calendar/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Email sequence writer",
+    "slug": "email-sequence",
+    "description": "Writes a multi-email nurture or onboarding sequence with subject lines and send timing.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/email-sequence/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Growth strategy",
+    "slug": "growth-strategy",
+    "description": "Proposes a prioritized growth-loop strategy (acquisition, activation, retention) for a product.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/growth-strategy/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "ICP builder",
+    "slug": "icp-builder",
+    "description": "Derives an ideal-customer-profile from firmographic and usage data.",
+    "category": "sales",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/icp-builder/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Newsletter writer",
+    "slug": "newsletter-writer",
+    "description": "Drafts a recurring email newsletter in a consistent voice from a set of source links/notes.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/newsletter/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Twitter/X thread writer",
+    "slug": "twitter-thread-writer",
+    "description": "Turns a long-form idea into a hook-driven X/Twitter thread.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/thread-writer/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Blog post writer",
+    "slug": "blog-post-writer",
+    "description": "Drafts a full SEO-aware blog post from a topic brief and keyword target.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/write-blog/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Landing page writer",
+    "slug": "landing-page-writer",
+    "description": "Writes complete landing page copy sections optimized for conversion.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/write-landing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "LinkedIn content writer",
+    "slug": "linkedin-content",
+    "description": "Drafts LinkedIn posts and carousels in a founder or company voice.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/linkedin-content/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Podcast marketing",
+    "slug": "podcast-marketing",
+    "description": "Turns a podcast episode into show notes, clips list, and social promotion copy.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/podcast-marketing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Lead magnet creator",
+    "slug": "lead-magnet",
+    "description": "Designs a lead-magnet offer (checklist, template, mini-course) and its opt-in copy.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/lead-magnet/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Demand generation planner",
+    "slug": "demand-generation",
+    "description": "Builds a demand-gen campaign plan spanning paid, organic, and lifecycle channels.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/demand-gen/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Facebook/Meta ads writer",
+    "slug": "facebook-ads",
+    "description": "Drafts Meta ad copy variants and targeting suggestions for a campaign brief.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/facebook-ads/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Generative engine optimization (GEO)",
+    "slug": "generative-engine-optimization",
+    "description": "Analyzes how a brand is represented in AI-assistant answers and proposes content fixes to improve citations.",
+    "category": "marketing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/geo-analysis/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Marketing slide deck builder",
+    "slug": "marketing-slides",
+    "description": "Builds branded marketing/sales slide decks from an outline.",
+    "category": "design",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "OpenClaudia",
+    "ownerUrl": "https://github.com/OpenClaudia",
+    "repoUrl": "https://github.com/OpenClaudia/openclaudia-skills",
+    "skillUrl": "https://raw.githubusercontent.com/OpenClaudia/openclaudia-skills/main/skills/marketing-slides/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Direct-response copywriting",
+    "slug": "direct-response-copywriting",
+    "description": "Writes persuasive marketing copy following classic direct-response structures (AIDA, PAS).",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "kostja94",
+    "ownerUrl": "https://github.com/kostja94",
+    "repoUrl": "https://github.com/kostja94/marketing-skills",
+    "skillUrl": "https://raw.githubusercontent.com/kostja94/marketing-skills/main/skills/content/copywriting/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Brand voice enforcement",
+    "slug": "brand-voice-enforcement",
+    "description": "Checks any draft copy against a defined brand voice guide and flags off-tone language.",
+    "category": "marketing",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/04-marketing/brand-voice-enforcement/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Domain name brainstormer",
+    "slug": "domain-name-brainstormer",
+    "description": "Generates and checks availability-style shortlists of brandable domain names for a new product.",
+    "category": "founder",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/04-marketing/domain-name-brainstormer/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Account research",
+    "slug": "account-research",
+    "description": "Compiles a target-account research brief before outreach (news, tech stack, org chart signals).",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/05-sales/account-research/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Sales call prep",
+    "slug": "sales-call-prep",
+    "description": "Prepares talking points and likely questions ahead of a specific sales call.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/05-sales/call-prep/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Competitive intelligence",
+    "slug": "competitive-intelligence",
+    "description": "Tracks and summarizes competitor moves relevant to active sales deals.",
+    "category": "research",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/05-sales/competitive-intelligence/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Outreach message composer",
+    "slug": "compose-outreach",
+    "description": "Drafts personalized first-touch outreach messages from prospect research notes.",
+    "category": "sales",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/05-sales/compose-outreach/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Sales daily briefing",
+    "slug": "sales-daily-briefing",
+    "description": "Summarizes the day's pipeline changes, meetings, and priority follow-ups.",
+    "category": "productivity",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/05-sales/daily-briefing/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Weekly prep brief",
+    "slug": "weekly-prep-brief",
+    "description": "Rolls up the week ahead's meetings and deals into one prep document.",
+    "category": "productivity",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/05-sales/weekly-prep-brief/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Feature spec writer",
+    "slug": "feature-spec",
+    "description": "Turns a feature idea into a structured spec with scope, edge cases, and acceptance criteria.",
+    "category": "product",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/09-product-management/feature-spec/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "PRD writer",
+    "slug": "prd-writer",
+    "description": "Drafts a full product requirements document from a problem statement and goals.",
+    "category": "product",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/09-product-management/prd-writer/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Product launch playbook",
+    "slug": "product-launch-playbook",
+    "description": "Provides a repeatable checklist-driven playbook for coordinating a product launch.",
+    "category": "product",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/09-product-management/product-launch-playbook/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Roadmap builder",
+    "slug": "roadmap-builder",
+    "description": "Organizes a backlog of initiatives into a themed, time-boxed product roadmap.",
+    "category": "product",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/09-product-management/roadmap-builder/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Sprint planning assistant",
+    "slug": "sprint-planning",
+    "description": "Helps groom and size a backlog into a sprint plan with capacity checks.",
+    "category": "product",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/09-product-management/sprint-planning/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "User research synthesizer",
+    "slug": "user-research-synthesizer",
+    "description": "Synthesizes raw user interview notes into themes, quotes, and prioritized insights.",
+    "category": "research",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/09-product-management/user-research-synthesizer/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Data visualization builder",
+    "slug": "data-visualization",
+    "description": "Chooses appropriate chart types and builds visualizations from a raw dataset.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/10-data-analytics/data-visualization/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Interactive dashboard builder",
+    "slug": "interactive-dashboard-builder",
+    "description": "Builds a self-contained interactive dashboard (HTML/JS) from tabular data.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/10-data-analytics/interactive-dashboard-builder/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Statistical analysis",
+    "slug": "statistical-analysis",
+    "description": "Runs appropriate statistical tests on a dataset and explains the results in plain language.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/10-data-analytics/statistical-analysis/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "CSV data summarizer",
+    "slug": "csv-data-summarizer",
+    "description": "Profiles and summarizes a CSV file's columns, distributions, and anomalies.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/10-data-analytics/csv-data-summarizer/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Startup financial plan",
+    "slug": "financial-plan",
+    "description": "Builds a basic startup financial plan/model (revenue, costs, runway) from a few inputs.",
+    "category": "founder",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/02-finance-accounting/financial-plan/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Invoice organizer",
+    "slug": "invoice-organizer",
+    "description": "Extracts and organizes line-item data from a folder of invoice PDFs/images.",
+    "category": "productivity",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "w95",
+    "ownerUrl": "https://github.com/w95",
+    "repoUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+    "skillUrl": "https://raw.githubusercontent.com/w95/awesome-claude-corporate-skills/main/02-finance-accounting/invoice-organizer/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Investor pitch deck",
+    "slug": "investor-pitch-deck",
+    "description": "Structures and drafts an investor pitch deck slide-by-slide from a company narrative.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/pitch-deck/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Fundraising email writer",
+    "slug": "fundraising-email",
+    "description": "Writes investor outreach and update emails for an active fundraise.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/fundraising-email/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Investor research",
+    "slug": "investor-research",
+    "description": "Researches and shortlists investors whose thesis matches the company's stage and sector.",
+    "category": "research",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/investor-research/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Data room builder",
+    "slug": "data-room-builder",
+    "description": "Assembles the standard document checklist and structure for an investor/diligence data room.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/data-room/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "MVP scoping",
+    "slug": "mvp-scoping",
+    "description": "Cuts a product idea down to a shippable MVP scope with explicit cut lines.",
+    "category": "product",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/mvp-scoping/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Board update writer",
+    "slug": "board-update",
+    "description": "Drafts a structured monthly/quarterly board update from raw metrics and notes.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/board-update/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Accelerator application writer",
+    "slug": "accelerator-application",
+    "description": "Drafts answers to standard YC-style accelerator application questions.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/accelerator-application/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "User feedback synthesis",
+    "slug": "user-feedback-synthesis",
+    "description": "Aggregates scattered customer feedback (support, reviews, calls) into ranked themes.",
+    "category": "research",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/feedback-synthesis/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Startup context builder",
+    "slug": "startup-context",
+    "description": "Builds and maintains a living one-document company context brief the founder can reuse across skills.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/startup-context/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Founder thought leadership",
+    "slug": "founder-thought-leadership",
+    "description": "Turns a founder's raw takes/notes into publishable LinkedIn/X thought-leadership posts.",
+    "category": "writing",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "shawnpang",
+    "ownerUrl": "https://github.com/shawnpang",
+    "repoUrl": "https://github.com/shawnpang/startup-founder-skills",
+    "skillUrl": "https://raw.githubusercontent.com/shawnpang/startup-founder-skills/main/skills/founder-thought-leadership/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Strategic sparring partner",
+    "slug": "strategic-sparring",
+    "description": "Acts as a challenge partner to pressure-test a founder's strategic decision before committing.",
+    "category": "founder",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "TheCraigHewitt",
+    "ownerUrl": "https://github.com/TheCraigHewitt",
+    "repoUrl": "https://github.com/TheCraigHewitt/skills",
+    "skillUrl": "https://raw.githubusercontent.com/TheCraigHewitt/skills/main/ceo/strategic-sparring/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Buyer persona builder",
+    "slug": "buyer-persona",
+    "description": "Builds detailed buyer personas from customer and deal data to guide messaging.",
+    "category": "sales",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "TheCraigHewitt",
+    "ownerUrl": "https://github.com/TheCraigHewitt",
+    "repoUrl": "https://github.com/TheCraigHewitt/skills",
+    "skillUrl": "https://raw.githubusercontent.com/TheCraigHewitt/skills/main/sales/buyer-persona/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Win/loss analysis",
+    "slug": "win-loss-analysis",
+    "description": "Analyzes closed-won and closed-lost deals to identify what actually drives outcomes.",
+    "category": "sales",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "TheCraigHewitt",
+    "ownerUrl": "https://github.com/TheCraigHewitt",
+    "repoUrl": "https://github.com/TheCraigHewitt/skills",
+    "skillUrl": "https://raw.githubusercontent.com/TheCraigHewitt/skills/main/sales/win-loss-analysis/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Sales negotiation prep",
+    "slug": "sales-negotiation",
+    "description": "Prepares negotiation positions, concessions, and fallback terms ahead of a deal close.",
+    "category": "sales",
+    "agents": [
+      "claude-code",
+      "cursor"
+    ],
+    "owner": "TheCraigHewitt",
+    "ownerUrl": "https://github.com/TheCraigHewitt",
+    "repoUrl": "https://github.com/TheCraigHewitt/skills",
+    "skillUrl": "https://raw.githubusercontent.com/TheCraigHewitt/skills/main/sales/negotiation/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Fundraising strategy",
+    "slug": "fundraising-strategy",
+    "description": "Plans a fundraise (round size, target investors, timeline) based on stage and traction.",
+    "category": "founder",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/founder-led/fundraising-strategy/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Investor update writer",
+    "slug": "investor-updates",
+    "description": "Drafts recurring investor update emails with consistent metrics sections.",
+    "category": "founder",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/founder-led/investor-updates/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "SaaS metrics calculator",
+    "slug": "saas-metrics-calculator",
+    "description": "Calculates core SaaS metrics (MRR, churn, CAC, LTV) from raw usage/billing data.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/founder-led/saas-metrics-calculator/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Pricing psychology",
+    "slug": "pricing-psychology",
+    "description": "Applies pricing-page psychology (anchoring, decoy pricing, framing) to a SaaS pricing page.",
+    "category": "marketing",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/founder-led/pricing-psychology/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Startup financial modeling",
+    "slug": "startup-financial-modeling",
+    "description": "Builds a lightweight startup financial model covering revenue, burn, and runway scenarios.",
+    "category": "founder",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/founder-led/financial-modeling/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "Growth experimentation",
+    "slug": "growth-experimentation",
+    "description": "Designs and prioritizes a backlog of growth experiments using an ICE/RICE framework.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/analytics/growth-experimentation/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  },
+  {
+    "name": "GTM metrics dashboard",
+    "slug": "gtm-metrics",
+    "description": "Defines and tracks the core go-to-market metrics funnel from lead to closed revenue.",
+    "category": "data",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "LeadMagic",
+    "ownerUrl": "https://github.com/LeadMagic",
+    "repoUrl": "https://github.com/LeadMagic/gtm-skills",
+    "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/analytics/gtm-metrics/SKILL.md",
+    "license": "MIT",
+    "variants": []
+  }
+]
