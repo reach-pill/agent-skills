@@ -5,7 +5,7 @@ A curated, centralized directory of **free, downloadable AI-agent skills** — b
 copywriting, outreach, positioning, decks, research, docs and data.
 
 Maintained by [ReachPill](https://reachpill.com). Browse it on the web at
-**[reachpill.com/skills](https://reachpill.com/skills)**.
+**[reachpill.com/resources/skills](https://reachpill.com/resources/skills)**.
 
 ## What's a skill?
 
