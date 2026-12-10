@@ -1545,5 +1545,20 @@
     "skillUrl": "https://raw.githubusercontent.com/LeadMagic/gtm-skills/main/skills/analytics/gtm-metrics/SKILL.md",
     "license": "MIT",
     "variants": []
+  },
+  {
+    "name": "BotSee AI visibility measurement",
+    "slug": "botsee-ai-visibility-measurement",
+    "description": "Configures buyer questions, inspects competitor mentions and cited sources, and reruns comparable AI-answer measurements after reviewed content changes. Free MIT client skill; a BotSee account/API key and paid hosted credits are required. Includes state-changing commands; review scope and costs before use. Official product icon: https://botsee.io/botsee/favicon.svg",
+    "category": "marketing",
+    "agents": [
+      "claude-code"
+    ],
+    "owner": "RivalSee",
+    "ownerUrl": "https://github.com/RivalSee",
+    "repoUrl": "https://github.com/RivalSee/botsee-skill",
+    "skillUrl": "https://raw.githubusercontent.com/RivalSee/botsee-skill/main/skills/botsee/SKILL.md",
+    "license": "MIT",
+    "variants": []
   }
 ]
